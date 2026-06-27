@@ -1,31 +1,36 @@
-# Built things
-_Debug/
-Compiled/
+# Xcode
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+*.xcworkspace/contents.xcworkspacedata
+DerivedData/
+build/
+*.ipa
+*.dSYM.zip
+*.dSYM
 
-# AudioCache can be rebuilt from sources
-AudioCache/
+# Swift Package Manager
+.build/
+.swiftpm/
 
-# Lockfile
-_OpenInEditor.lock
+# CocoaPods (if ever used)
+Pods/
+Podfile.lock
 
-# User settings
-Game.agf.user
-*.crm.user
+# macOS
+.DS_Store
+*.swp
+*.swo
 
-# Backups
-Game.agf.bak
-backup_acsprset.spr
+# Environment / secrets
+*.env
+Secrets.swift
+Config.private.swift
 
-# Memory dumps
-*.dmp
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+fastlane/test_output
 
-# Temporary files
-# temporarily created during sprite or room background compression
-~aclzw.tmp
-# temporary, main game data, before getting packed into exe
-game28.dta
-# temporary build of the game before being moved to Compiled/ folder
-*.exe
-
-# Log files
-warnings.log
+# Xcode archives
+*.xcarchive
